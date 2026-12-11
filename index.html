@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pendaftaran anggota baru HIMA Informatika.">
+  <title>Pendaftaran Anggota | HIMA Informatika</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="HIMA Informatika - Beranda">
+      <span class="brand-mark">⌘</span>
+      <span>HIMA INFORMATIKA<small>Himpunan Mahasiswa Informatika</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#pendaftaran" class="nav-cta">Pendaftaran</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <span class="eyebrow">OPEN RECRUITMENT ANGGOTA BARU</span>
+        <h1>Jadilah Bagian dari<br><span>HIMA Informatika</span></h1>
+        <p>Kembangkan kemampuan, perluas relasi, dan wujudkan ide kreatif bersama keluarga besar HIMA Informatika.</p>
+        <a class="button primary" href="#pendaftaran">Daftar Sekarang</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi teknologi">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window"><div class="window-dots">● ● ●</div><pre>&lt;hima&gt;
+  belajar();
+  berkarya();
+  berkolaborasi();
+&lt;/hima&gt;</pre></div>
+        <div class="hero-badge">IDEA<br>→ ACTION</div>
+      </div>
+    </section>
+
+    <section class="section about" id="tentang">
+      <div class="section-heading">
+        <span class="eyebrow">KENALI KAMI</span>
+        <h2>Tentang Organisasi</h2>
+        <p>Ruang belajar dan berkembang bagi mahasiswa Informatika.</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <div class="icon">🎯</div><h3>Tujuan</h3>
+          <p>Menjadi wadah pengembangan potensi, kreativitas, dan kompetensi mahasiswa di bidang teknologi informasi.</p>
+        </article>
+        <article class="info-card">
+          <div class="icon">🤝</div><h3>Visi</h3>
+          <p>Membangun mahasiswa yang aktif, inovatif, kolaboratif, dan memiliki kepedulian terhadap lingkungan kampus.</p>
+        </article>
+        <article class="info-card">
+          <div class="icon">💡</div><h3>Misi</h3>
+          <p>Menyelenggarakan kegiatan edukatif, berbagi pengetahuan, serta memperkuat solidaritas antaranggota.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section activities" id="kegiatan">
+      <div class="section-heading">
+        <span class="eyebrow">PROGRAM KAMI</span>
+        <h2>Kegiatan Organisasi</h2>
+        <p>Beberapa kegiatan yang dapat diikuti anggota.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-card"><span class="activity-icon">💻</span><div><h3>Workshop Teknologi</h3><p>Belajar pemrograman, desain, dan teknologi terkini melalui praktik langsung.</p></div></article>
+        <article class="activity-card"><span class="activity-icon">🎤</span><div><h3>Seminar & Sharing</h3><p>Berbagi wawasan bersama praktisi, alumni, dan sesama mahasiswa.</p></div></article>
+        <article class="activity-card"><span class="activity-icon">🌱</span><div><h3>Pengabdian & Sosial</h3><p>Mengembangkan kepedulian sosial melalui kegiatan kolaboratif.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section registration" id="pendaftaran">
+      <div class="section-heading">
+        <span class="eyebrow">GABUNG BERSAMA KAMI</span>
+        <h2>Formulir Pendaftaran Anggota</h2>
+        <p>Isi data berikut dengan benar. Semua kolom wajib diisi.</p>
+      </div>
+      <form id="registrationForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span>*</span></label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required minlength="3">
+            <small class="field-error" id="namaError"></small>
+          </div>
+          <div class="form-group">
+            <label for="nim">NIM <span>*</span></label>
+            <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required pattern="[0-9]{5,20}" title="NIM harus berupa 5–20 angka.">
+            <small class="field-error" id="nimError"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span>*</span></label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            <small class="field-error" id="emailError"></small>
+          </div>
+          <div class="form-group">
+            <label for="prodi">Program Studi <span>*</span></label>
+            <select id="prodi" name="prodi" required>
+              <option value="">Pilih program studi</option>
+              <option>Sistem Informasi</option>
+              <option>Informatika</option>
+              <option>Manajemen</option>
+              <option>Akuntansi</option>
+              <option>Lainnya</option>
+            </select>
+            <small class="field-error" id="prodiError"></small>
+          </div>
+          <div class="form-group full">
+            <label for="alasan">Alasan Bergabung <span>*</span></label>
+            <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan alasan dan harapan Anda bergabung..." required minlength="10"></textarea>
+            <small class="field-error" id="alasanError"></small>
+          </div>
+        </div>
+        <button type="submit" class="button primary submit-button">Kirim Pendaftaran</button>
+        <p class="form-note">* Data pada contoh proyek ini hanya diproses di browser dan belum dikirim ke server/database.</p>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>HIMA INFORMATIKA</strong>
+    <p>Belajar • Berkarya • Berkolaborasi</p>
+    <small>© 2026 HIMA Informatika. Contoh proyek pembelajaran.</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
